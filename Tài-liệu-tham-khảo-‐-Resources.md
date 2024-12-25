@@ -1,4 +1,4 @@
-![VNUHCM-ITUS](https://github.com/anthony2708/tech-savvy/blob/main/coding/portal/public/img/favicon/logo_khtn_remake_1.svg)
+![VNUHCM-ITUS](https://github.com/anthony2708/anthony2708/blob/main/tech-savvy/coding/portal/public/img/favicon/logo_khtn_remake_1.svg)
 
 # Vietnamese - Tiếng Việt
 
