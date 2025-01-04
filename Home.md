@@ -1,1 +1,58 @@
-Welcome to the anthony2708 wiki!
+### 🎇 Introducing Anthony
+
+![Myself](https://github.com/anthony2708/anthony2708/blob/main/myself.jpg)
+
+<p align="center">
+<table>
+    <tr>
+      <th>Attributes</th>
+      <th>Value</th>
+    </tr>
+    <tr>
+      <td>💳 Name</td>
+      <td><b>Anthony Bùi Lê Tuấn Anh<b></td>
+    </tr>
+    <tr>
+      <td>📅 DOB</td>
+      <td>Aug 27th, 2001 (23)</td>
+    </tr>
+    <tr>
+      <td>🏡 Hometown</td>
+      <td>Hoa Thanh Town, Tay Ninh Province, Vietnam</td>
+    </tr>
+    <tr>
+      <td>📗 Current Title</td>
+      <td><b>IT Helpdesk Engineer<b></td>
+    </tr>
+    <tr>
+      <td>💻 Company</td>
+      <td><b>The Five Group Pty Ltd, Australia<b></td>
+    </tr>
+    <tr>
+      <td>🏫 Previous Uni</td>
+      <td><b><i>Vietnam National University of Ho Chi Minh City - University of Science</i></b></td>
+    </tr>
+    <tr>
+      <td>📮 Contact</td>
+      <td>
+        <a href="https://www.facebook.com/buile.tuananh"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/facebook.svg"></a>
+<a href="https://www.instagram.com/yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/instagram.svg"></a>
+<a href="https://www.github.com/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/github.svg"></a>
+<a href="https://www.linkedin.com/in/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/linkedin.svg"></a>
+<a href="https://www.youtube.com/@yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/youtube.svg"></a>
+      </td>
+    </tr>
+</table>
+</p>
+
+
+### 💻 Github Statistics
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=anthony2708&count_private=true&show_icons=true&theme=dracula" alt="anthony2708" /></p>
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anthony2708&layout=compact&langs_count=10&card_width=445&theme=dracula" alt="Language Stats" /></p>
+
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=anthony2708&theme=dracula" alt="GitHub Streak" /></p>
+
+
+
