@@ -35,11 +35,17 @@
     <tr>
       <td>📮 Contact</td>
       <td>
-        <a href="https://www.facebook.com/buile.tuananh"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/facebook.svg"></a>
-<a href="https://www.instagram.com/yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/instagram.svg"></a>
-<a href="https://www.github.com/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/github.svg"></a>
-<a href="https://www.linkedin.com/in/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/linkedin.svg"></a>
-<a href="https://www.youtube.com/@yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/youtube.svg"></a>
+        <ul>
+          <li>Social media:
+            <a href="https://www.facebook.com/buile.tuananh"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/facebook.svg"></a>
+            <a href="https://www.instagram.com/yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/instagram.svg"></a>
+            <a href="https://www.github.com/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/github.svg"></a>
+            <a href="https://www.linkedin.com/in/anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/linkedin.svg"></a>
+            <a href="https://www.youtube.com/@yourlove.anthony2708"><img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/youtube.svg"></a>
+          </li>
+          <li>Website: <a href="https://www.builetuananh.name.vn/">https://www.builetuananh.name.vn</li>
+          <li>Telephone: <a href="tel:+84937826135">(+84/0) 937-826-135 (available in VN only)</li>
+        </ul>
       </td>
     </tr>
 </table>
