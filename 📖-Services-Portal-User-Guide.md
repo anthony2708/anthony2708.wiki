@@ -1,3 +1,7 @@
+> _**Note**_: See the Vietnamese version **[here](https://github.com/anthony2708/anthony2708/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-C%E1%BB%95ng-d%E1%BB%8Bch-v%E1%BB%A5)**
+
+***
+
 There are several ways to access the Services Portal:
 
 1. Access from **[this link](https://portal.builetuananh.name.vn/en/services)**
@@ -16,6 +20,6 @@ From the Services Portal, users can access the guide by clicking on **Hướng d
 
 There are currently three different services as follows:
 
-1. **URL Shortener** ([User Guide](https://portal.builetuananh.name.vn/en/docs/guide/shortener))
-2. **English L&T** ([User Guide](https://portal.builetuananh.name.vn/en/docs/guide/english))
-3. **Images Gallery** ([User Guide](https://portal.builetuananh.name.vn/en/docs/guide/gallery))
+1. **URL Shortener** ([User Guide](https://github.com/anthony2708/anthony2708/wiki/URL-Shortener-%E2%80%90-English))
+2. **English L&T** ([User Guide](https://github.com/anthony2708/anthony2708/wiki/English-L&T-%E2%80%90-English))
+3. **Images Gallery** ([User Guide](https://github.com/anthony2708/anthony2708/wiki/Images-Gallery-%E2%80%90-English))
