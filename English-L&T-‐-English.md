@@ -25,5 +25,5 @@ Enter the learner's ID into the search bar, then click on **Search**. The system
 * The **Resources** section updates the reference materials used for teaching and learning on the system.
 * The **Announcements** section updates the latest announcements from the teacher (class registration schedule, holidays, system access links, ...)
 
-### English Courses section
+## English Courses section
 This section updates the English courses that are currently being taught, allowing users to review the lessons that have been recorded previously through the system's official YouTube platform.
