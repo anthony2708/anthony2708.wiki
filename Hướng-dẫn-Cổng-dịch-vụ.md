@@ -1,8 +1,8 @@
 Để sử dụng cổng dịch vụ, có các cách sau:
 
 * Truy cập vào đường dẫn **[này](https://portal.builetuananh.name.vn/services)**
-* Từ thanh điều hướng, chọn Dịch vụ
-* Từ phần chân trang, mục Trang chủ chọn Cổng dịch vụ
+* Từ thanh điều hướng, chọn **Dịch vụ**
+* Từ phần chân trang, mục Trang chủ chọn **Cổng dịch vụ**
 
 Màn hình sẽ hiện giao diện như hình dưới.
 
@@ -14,6 +14,6 @@ Từ Cổng dịch vụ, người dùng có thể truy cập vào Hướng dẫn
 
 Hiện tại hệ thống có ba dịch vụ khác nhau như sau:
 
-* Dịch vụ URL Shortener ([xem hướng dẫn tại đây](https://portal.builetuananh.name.vn/docs/guide/shortener))
-* Dịch vụ English L&T ([xem hướng dẫn tại đây](https://portal.builetuananh.name.vn/docs/guide/english))
-* Dịch vụ Images Gallery ([xem hướng dẫn tại đây](https://portal.builetuananh.name.vn/docs/guide/gallery))
+* Dịch vụ **URL Shortener** ([xem hướng dẫn tại đây](https://github.com/anthony2708/anthony2708/wiki/URL-Shortener-%E2%80%90-Ti%E1%BA%BFng-Vi%E1%BB%87t))
+* Dịch vụ **English L&T** ([xem hướng dẫn tại đây](https://github.com/anthony2708/anthony2708/wiki/English-L&T-%E2%80%90-Ti%E1%BA%BFng-Vi%E1%BB%87t))
+* Dịch vụ **Images Gallery** ([xem hướng dẫn tại đây](https://github.com/anthony2708/anthony2708/wiki/Images-Gallery-%E2%80%90-Ti%E1%BA%BFng-Vi%E1%BB%87t))
