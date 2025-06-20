@@ -1,3 +1,7 @@
+> _**Note**_: Watch the English version **[here](https://github.com/anthony2708/anthony2708/wiki/%F0%9F%93%96-Services-Portal-User-Guide)**
+
+***
+
 Để sử dụng cổng dịch vụ, có các cách sau:
 
 * Truy cập vào đường dẫn **[này](https://portal.builetuananh.name.vn/services)**
