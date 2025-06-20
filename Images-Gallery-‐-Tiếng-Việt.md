@@ -10,7 +10,7 @@ Dịch vụ Images Gallery cho phép người dùng xem lại các hình ảnh �
 2. Từ thanh điều hướng, chọn **Dịch vụ**
 3. Từ phần chân trang, mục Trang chủ chọn **Cổng dịch vụ**
 
-Chọn dịch vụ Images Gallery, nhấn nút Truy cập. Hệ thống sẽ tự chuyển hướng đến trang của dịch vụ như hình dưới.
+Chọn dịch vụ **Images Gallery**, nhấn nút **Truy cập**. Hệ thống sẽ tự chuyển hướng đến trang của dịch vụ như hình dưới.
 
 ![Images Gallery](https://github.com/user-attachments/assets/512efce7-0d58-4e91-9ed0-a0833040768d)
 
