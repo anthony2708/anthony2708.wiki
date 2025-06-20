@@ -1,7 +1,7 @@
 # Hướng dẫn cổng dịch vụ - Services Portal
 
 Hướng dẫn chung/General Instruction:
-- [Tiếng Việt](https://github.com/anthony2708/anthony2708/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-C%E1%BB%95ng-d%E1%BB%8Bch-v%E1%BB%A5)
+- [Tiếng Việt](https://github.com/anthony2708/anthony2708/wiki/%F0%9F%93%96-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-C%E1%BB%95ng-d%E1%BB%8Bch-v%E1%BB%A5)
 - [English](https://github.com/anthony2708/anthony2708/wiki/%F0%9F%93%96-Services-Portal-User-Guide)
 
 ## URL Shortener
