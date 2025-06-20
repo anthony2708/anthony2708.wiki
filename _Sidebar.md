@@ -12,7 +12,7 @@ Hướng dẫn chung/General Instruction:
 ## English L&T
 
   - [Tiếng Việt](https://github.com/anthony2708/anthony2708/wiki/English-L&T-%E2%80%90-Ti%E1%BA%BFng-Vi%E1%BB%87t)
-  - [English]
+  - [English](https://github.com/anthony2708/anthony2708/wiki/English-L&T-%E2%80%90-English)
 
 ## Images Gallery
 
