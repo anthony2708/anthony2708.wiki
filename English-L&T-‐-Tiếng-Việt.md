@@ -8,7 +8,7 @@ Dịch vụ English L&T cho phép người dùng theo dõi tiến độ học t�
 2. Từ thanh điều hướng, chọn **Dịch vụ**
 3. Từ phần chân trang, mục Trang chủ chọn **Cổng dịch vụ**
 
-Chọn dịch vụ English L&T, nhấn nút Truy cập. Hệ thống sẽ tự chuyển hướng đến trang của dịch vụ như hình dưới.
+Chọn dịch vụ **English L&T**, nhấn nút **Truy cập**. Hệ thống sẽ tự chuyển hướng đến trang của dịch vụ như hình dưới.
 
 ![ELT](https://github.com/user-attachments/assets/1fdbbc48-69f0-444c-97ee-780d70e7576b)
 
@@ -18,7 +18,7 @@ Chọn dịch vụ English L&T, nhấn nút Truy cập. Hệ thống sẽ tự c
 
 ## Thanh tìm kiếm và mục Scoreboard
 
-Nhập mã số định danh của học viên vào thanh tìm kiếm trung tâm, sau đó nhấn nút Search. Hệ thống tự động tìm và thông báo kết quả bảng điểm đến người dùng. Khi chưa hoặc không có kết quả, hệ thống sẽ thông báo cho người dùng như hình trên.
+Nhập mã số định danh của học viên vào thanh tìm kiếm trung tâm, sau đó nhấn nút **Search**. Hệ thống tự động tìm và thông báo kết quả bảng điểm đến người dùng. Khi chưa hoặc không có kết quả, hệ thống sẽ thông báo cho người dùng như hình trên.
 
 ## Cụm mục Resources/Announcements
 
