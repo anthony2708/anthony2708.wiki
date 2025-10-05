@@ -36,4 +36,4 @@ Including Major-related courses of Computer Networking and Telecommunications. A
 
 Including the remaining Major-related courses of Computer Networking and Telecommunications. Also including some resources for taking the **Graduation Thesis/Project/Internship**.
 
-[ACCESS HERE - TRUY CẬP](https://github.com/anthony2708/projects/blob/main/vnuhcm-itus/Readme.md)
+[ACCESS HERE - TRUY CẬP](https://github.com/anthony2708-backup/projects/blob/main/vnuhcm-itus/Readme.md)
